@@ -1,0 +1,35 @@
+{
+  "image_command": ["M画图", "M生成"],
+  "print_model_command": "M打印模型",
+  "add_model_command": "M添加模型",
+  "base_url": "https://api-inference.modelscope.cn/",
+  "api_key": "your_modelscope_api_key",
+  "default_model": "Qwen/Qwen-Image",
+  "model_map": {
+    "qwen": "Qwen/Qwen-Image",
+    "flux": "MusePublic/489_ckpt_FLUX_1",
+    "majic": "MAILAND/majicflus_v1",
+    "krea": "black-forest-labs/FLUX.1-Krea-dev",
+    "kontext": "MusePublic/FLUX.1-Kontext-Dev",
+    "小红书": "yiwanji/FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2"
+  },
+  "default_seed": -1,
+  "default_steps": 30,
+  "default_guidance": 3.5,
+  "default_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry",
+  "default_ratio": "1:1",
+  "qwen_ratios": {
+    "1:1": {"width": 1328, "height": 1328},
+    "3:4": {"width": 1104, "height": 1472},
+    "4:3": {"width": 1472, "height": 1104},
+    "9:16": {"width": 928, "height": 1664},
+    "16:9": {"width": 1664, "height": 928}         
+  },
+  "normal_ratios": {
+    "1:1": {"width": 1024, "height": 1024},
+    "3:4": {"width": 864, "height": 1152},
+    "4:3": {"width": 1152, "height": 864},
+    "9:16": {"width": 768, "height": 1344},
+    "16:9": {"width": 1344, "height": 768}         
+  }
+}
